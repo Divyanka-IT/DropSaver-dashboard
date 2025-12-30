@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DropSaver Live Dashboard</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>💧 DropSaver Dashboard</h1>
+  <p class="tagline">Drink the best, reuse the rest.</p>
+
+  <!-- INPUT -->
+  <div class="input-box">
+    <label>RO Input Water (Liters / Day)</label><br>
+    <input type="number" id="roInput" value="60">
+    <button onclick="calculate()">Calculate</button>
+  </div>
+
+  <!-- OUTPUT CARDS -->
+  <div class="container">
+
+    <div class="card">
+      <h3>Drinking Water</h3>
+      <p id="drinkWater">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Waste Water</h3>
+      <p id="wasteWater">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Water Reused</h3>
+      <p id="reuseWater">0</p>
+    </div>
+
+    <div class="card highlight">
+      <h3>Monthly Water Saved</h3>
+      <p id="monthlySaved">0</p>
+    </div>
+
+  </div>
+
+  <canvas id="waterChart"></canvas>
+
+  <!-- IMPACT DASHBOARD -->
+  <h2 class="impact-title">🌍 Live Impact Dashboard</h2>
+
+  <div class="impact-grid">
+
+    <div class="impact-card">
+      <h4>💧 Water Saved</h4>
+      <p><span id="impactWater">0</span> L/day</p>
+      <small>Recovered RO waste</small>
+    </div>
+
+    <div class="impact-card">
+      <h4>🌱 Environmental</h4>
+      <p><span id="impactCarbon">0</span> kg CO₂</p>
+      <small>Carbon footprint reduced</small>
+    </div>
+
+    <div class="impact-card">
+      <h4>₹ Economic</h4>
+      <p>₹ <span id="impactMoney">0</span>/month</p>
+      <small>Lower water bills</small>
+    </div>
+
+    <div class="impact-card">
+      <h4>🏠 Social</h4>
+      <p>Household Reuse</p>
+      <small>Gardening & cleaning</small>
+    </div>
+
+  </div>
+
+  <!-- FEASIBILITY -->
+  <div class="impact-info">
+
+    <div class="info-box">
+      <h4>⚙️ Technical Feasibility</h4>
+      <ul>
+        <li>Works with existing RO</li>
+        <li>Low-cost IoT sensors</li>
+        <li>Minimal plumbing change</li>
+      </ul>
+    </div>
+
+    <div class="info-box">
+      <h4>📈 Scalability</h4>
+      <ul>
+        <li>Homes & apartments</li>
+        <li>Society-level deployment</li>
+        <li>Smart city integration</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

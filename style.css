@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f9ff;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #0a4fa3;
+}
+
+.tagline {
+  font-style: italic;
+}
+
+.input-box {
+  margin: 20px 0;
+}
+
+input {
+  padding: 8px;
+  width: 120px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 15px;
+  margin-left: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 200px;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.highlight {
+  background: #e6f7ff;
+}
+
+canvas {
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+/* IMPACT DASHBOARD */
+.impact-title {
+  margin-top: 40px;
+  color: #023e8a;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.impact-card {
+  background: white;
+  border: 2px solid #90dbf4;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.impact-card h4 {
+  margin: 5px 0;
+}
+
+.impact-card p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+.impact-info {
+  max-width: 600px;
+  margin: 25px auto;
+}
+
+.info-box {
+  background: white;
+  border: 2px solid #80ed99;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.info-box h4 {
+  margin-bottom: 6px;
+}
